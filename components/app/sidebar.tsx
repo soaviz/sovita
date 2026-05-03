@@ -49,7 +49,7 @@ export function Sidebar() {
             letterSpacing: '-0.02em',
           }}
         >
-          SOAVIZ
+          SOVITA
         </span>
       </div>
 

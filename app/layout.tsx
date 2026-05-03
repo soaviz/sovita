@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'SOAVIZ',
-  description: 'AI 페르소나 콘텐츠 스튜디오',
+  title: 'Sovita',
+  description: 'Your living AI persona.',
 }
 
 export default function RootLayout({
